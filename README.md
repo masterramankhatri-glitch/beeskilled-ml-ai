@@ -26,5 +26,17 @@ Focus: Model building, training, accuracy testing
 Files in `Week-2/`:
 - `Week2_ML_AI_Assignment_Raman.ipynb` — complete executed notebook with outputs
 
-## Weeks 3–4
-Will be added here as they unlock on the LMS.
+## Week 3 — Unsupervised Learning (Clustering & Dimensionality Reduction)
+Focus: Clustering, Dimensionality Reduction, Scaling
+
+- **Assignment 1:** K-Means clustering on the Iris dataset (k=3, chosen via the Elbow method) + cluster visualisation
+- **Assignment 2:** PCA dimensionality reduction to 2D — PC1 72.96% + PC2 22.85% = 95.81% of variance retained
+- **Mini Project 3:** Iris Flower Clustering Project — K-Means (k=3), scatter plots, predicted clusters vs true labels: Adjusted Rand Index 0.6201, best-mapping accuracy 83.33% (125/150)
+- **Practice Set:** K-Means cluster centres, cluster visualisation, PCA to 2D, explained variance ratio
+- **Bonus:** Model saving/loading with joblib (scaler, K-Means, PCA) — reload verified identical
+
+Files in `Week-3/`:
+- `Week3_ML_AI_Assignment_Raman.ipynb` — complete executed notebook with outputs
+
+## Week 4
+Will be added here as it unlocks on the LMS.
