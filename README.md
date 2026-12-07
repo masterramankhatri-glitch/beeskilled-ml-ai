@@ -38,5 +38,15 @@ Focus: Clustering, Dimensionality Reduction, Scaling
 Files in `Week-3/`:
 - `Week3_ML_AI_Assignment_Raman.ipynb` — complete executed notebook with outputs
 
-## Week 4
-Will be added here as it unlocks on the LMS.
+
+
+## Week 4 — Major Project (Capstone): Heart Disease Prediction
+Focus: Full ML pipeline, model evaluation & optimisation
+
+- Mini Project: Heart Disease Prediction on the Kaggle Heart Disease UCI dataset (303 rows, cleaned to 297; target 160 no-disease / 137 disease)
+- Logistic Regression — Accuracy 83.33%, Precision 84.62%, Recall 78.57%; Decision Tree — Accuracy 70.00%
+- Confusion matrices and ROC curve plotted for both models
+- Practice Set: 5-fold cross-validation on Logistic Regression (mean accuracy 82.47%); GridSearchCV-tuned SVM (best: C=0.1, rbf kernel) — Accuracy 86.67%, Precision 91.67%, Recall 78.57%; best model + scaler saved and reloaded with joblib, new-patient prediction verified
+
+Files in `Week-4/`:
+- `Week-4-Heart-Disease-Prediction.ipynb` — complete executed notebook with outputs
